@@ -29,3 +29,6 @@ tools/weixin-local-assistant/config.txt
 *.ts.net.key
 /public/models/world-builder/
 core.*
+
+# Local Netlify folder
+.netlify
